@@ -1,6 +1,6 @@
-Users
+# Users
 
-Sign Up
+## Sign Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
     * When I'm on the /signup page:
@@ -10,7 +10,7 @@ Sign Up
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
         * So that I can try again without needing to refill forms I entered valid data into.
 
-Log in
+## Log in
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
     * When I'm on the /login page:
@@ -20,16 +20,16 @@ Log in
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
         * So that I can try again without needing to refill forms I entered valid data into.
 
-Staying Logged In
+## Staying Logged In
 
 * I want to be able to stay logged in, if I check the appropriate option for it. I certainly hope that I do not need to re-login every time I access the site, as it is a mainstream feature for sites these days.
 
-Demo User
+## Demo User
 
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
 
 
-Log Out
+## Log Out
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
     * While on any page of the site:

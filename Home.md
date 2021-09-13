@@ -1,8 +1,6 @@
-Welcome to the TwoLeftThumbs wiki!
-***
-TwoLeftThumbs, a StackOverflow clone, is a public platform building the definitive collection of gaming questions & answers.
-***
+# Welcome to the TwoLeftThumbs wiki!
 
-[Feature List](https://github.com/CroissantAhhh/TwoLeftThumbs/wiki/Feature-List)
-***
+TwoLeftThumbs, a StackOverflow clone, is a public platform building the definitive collection of gaming questions & answers.
+
+# [Feature List](https://github.com/CroissantAhhh/TwoLeftThumbs/wiki/Feature-List)
 

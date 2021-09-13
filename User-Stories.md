@@ -59,11 +59,16 @@
         * I can view the questions, as well as the associated answers/comments and downvotes/upvotes.
             * So that I can read and respond to answers/comments I think are/not helpful
 
-## Updating Questions
+## Updating Questions and Answers
 *  As a logged in user, I want to be able to edit my questions by clicking an ‘Edit’ button associated with the question anywhere that question appears.
     * When I'm on the /questions, /questions/:id, or /users/:id/questions pages:
         * I can click "Edit" to make permanent changes to questions I have posted.
             * So that I can fix any errors I make in my questions.
+
+* As a logged in user, I want to be able to edit my answers by clicking an 'Edit' button  associated with the answer anywhere that answer appears. 
+    * When I'm on the /questions, /questions/:id or /user/:id/questions pages:
+        * I can click "Edit to make permanent changes to answers I have posted.
+            * So I can update any errors I made in the answers I've given.
 
 ## Deleting Questions
 * As a logged in user, I want to be able to delete my question by clicking a Delete button associated with the question anywhere that questions appears.

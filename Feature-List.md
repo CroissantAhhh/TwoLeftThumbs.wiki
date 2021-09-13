@@ -19,6 +19,10 @@
 
 # 4. Search for Questions
    * All users can search for specific questions.
+   * Set number of displayed results per page.
+   * Results can be sorted by Newest, Active, and Total Votes.
+   * Section for Advanced Search Options.
+   * Page Selectors and Results per Page options display on the bottom of the page.
 
 
 # 5. Upvote / Downvote Answer
@@ -33,8 +37,5 @@
    * Polymorphic Up/Down Votes: Questions, Answers, Comments
    * Code Snippets in Answers
 
--------------
-   * All users can view up to 500(?) results.
-   * Results can be sort by Relevance, Newest, Active, and Votes.
-   * Section for Advanced Search Tips.
-   * Page Selectors and Results per Page options display on the bottom of the page.
+
+  

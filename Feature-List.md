@@ -14,3 +14,9 @@ Two Left Thumbs - Feature List
 4. Search for Questions
 
 5. Upvote / Downvote Answer
+
+6. Bonus Features
+   * Question Categories
+   * Comment on Questions / Answers
+   * Polymorphic Up/Down Votes: Questions, Answers, Comments
+   * Code Snippets in Answers

@@ -14,6 +14,10 @@ Two Left Thumbs - Feature List
 4. Search for Questions
 
 5. Upvote / Downvote Answer
+   * Logged in users can upvote answers
+   * Logged in users can downvote answers
+   * Logged in users can remove their own Upvote / Downvote
+   * All users can see how many users have Upvote / Downvote an answer
 
 6. Bonus Features
    * Question Categories

@@ -1,1 +1,36 @@
--temp-
+Users
+
+Sign Up
+
+* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+    * When I'm on the /signup page:
+        * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+        * I would like the website to log me in upon successful completion of the sign-up form. Not only do I want to be automatically logged in, but I also want to be directed to the same page I was on prior to going to the sign up page.
+    * When I enter invalid data on the sign-up form:
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+        * So that I can try again without needing to refill forms I entered valid data into.
+
+Log in
+
+* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+    * When I'm on the /login page:
+        * I would like to be able to enter my username and password on a clearly laid out form.
+        * I would like the website to log me in upon successful completion of the lob-up form. Not only do I want to be automatically logged in, but I also want to be directed to the same page I was on prior to going to the sign up page.
+    * When I enter invalid data on the log-up form:
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+        * So that I can try again without needing to refill forms I entered valid data into.
+
+Staying Logged In
+
+* I want to be able to stay logged in, if I check the appropriate option for it. I certainly hope that I do not need to re-login every time I access the site, as it is a mainstream feature for sites these days.
+
+Demo User
+
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+
+
+Log Out
+
+* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+    * While on any page of the site:
+        * I can log out of my account and be redirected to either whatever page I was already on, or just the home page if I was on a user-specific-only page.

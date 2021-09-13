@@ -44,6 +44,10 @@
     * I can write and submit my new question.
         * So hopefully someone could chime in and answer my question
 
+* As a logged in user, I want to be able to ask a new question/keywords about anything gaming related.
+    * I can write and submit my new question/keywords
+        * I am expecting a return of relevant questions, answers as well as comments based on the words in my query.
+
 ## Viewing Questions
 * As a logged in/ logged out user, I want to be able to view a selection of the most recent queries people have as.
     * When I’m on the /home page:

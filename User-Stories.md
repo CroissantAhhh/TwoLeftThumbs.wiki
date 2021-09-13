@@ -70,6 +70,10 @@
         * I can click "Edit to make permanent changes to answers I have posted.
             * So I can update any errors I made in the answers I've given.
 
+* As a logged in user, I want to be able change my vote by clicking on the vote button associated with the answer/question anywhere that answer/question appears.
+    * When I'm on the /questions, /questions/:id or /user/:id/questions pages:
+        * I can click the upvote/downvote button to make permanent changes to vote I have casted.
+
 ## Deleting Questions
 * As a logged in user, I want to be able to delete my question by clicking a Delete button associated with the question anywhere that questions appears.
     * When I'm on the /questions, /questions/:id, or /users/:id/questions pages:

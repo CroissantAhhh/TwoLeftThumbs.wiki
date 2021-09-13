@@ -34,8 +34,7 @@
 # 6. Bonus Features
    * Question Categories
    * Comment on Questions / Answers
-   * Polymorphic Up/Down Votes: Questions, Answers, Comments
-   * Code Snippets in Answers
+   
 
 
   

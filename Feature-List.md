@@ -32,3 +32,9 @@
    * Comment on Questions / Answers
    * Polymorphic Up/Down Votes: Questions, Answers, Comments
    * Code Snippets in Answers
+
+-------------
+   * All users can view up to 500(?) results.
+   * Results can be sort by Relevance, Newest, Active, and Votes.
+   * Section for Advanced Search Tips.
+   * Page Selectors and Results per Page options display on the bottom of the page.

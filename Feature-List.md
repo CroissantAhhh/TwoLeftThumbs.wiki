@@ -18,6 +18,8 @@
    * All users can view answers to questions.
 
 # 4. Search for Questions
+   * All users can search for specific questions.
+
 
 # 5. Upvote / Downvote Answer
    * Logged in users can upvote answers

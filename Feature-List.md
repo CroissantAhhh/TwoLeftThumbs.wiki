@@ -8,8 +8,14 @@ Two Left Thumbs - Feature List
    * Logged out users are directed to a page displaying several recent questions.
 
 2. Ask Questions
+   * Logged in users can post questions.
+   * Logged in users can edit and delete their own questions.
+   * All users can view a sampling of the most recent questions.
 
 3. Answer Questions
+   * Logged in users can post answers to questions.
+   * Logged in users can edit and delete their own answers.
+   * All users can view answers to questions.
 
 4. Search for Questions
 

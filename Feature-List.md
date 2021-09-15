@@ -34,6 +34,7 @@
 # 6. Bonus Features
    * Question Categories
    * Comment on Questions / Answers
+   * Reputation feature for users
    
 
 

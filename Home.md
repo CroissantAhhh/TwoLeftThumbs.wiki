@@ -6,3 +6,4 @@ TwoLeftThumbs, a StackOverflow clone, is a public platform building the definiti
 
 # [User Stories](https://github.com/CroissantAhhh/TwoLeftThumbs/wiki/User-Stories)
 
+# [Database Schema](https://github.com/CroissantAhhh/TwoLeftThumbs/wiki/Database-Schema)

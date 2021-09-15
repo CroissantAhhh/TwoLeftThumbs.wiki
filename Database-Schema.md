@@ -5,6 +5,8 @@
 | Column Name    | Data Type     | Details               |
 | -------------- | ------------- | --------------------- |
 | id             | integer       | not null, primary key |
+| firstName      | string        | not null, unique      |
+| lastName       | string        | not null, unique      |
 | email          | string        | not null, unique      |
 | hashedPassword | string        | not null              |
 | createdAt      | datetime      | not null              |
@@ -16,6 +18,7 @@
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
 | votes         | integer       | not null              |
+| title         | string        | not null              |
 | body          | text          | not null              |
 | userId        | integer       | not null, foreign key |
 | createdAt     | datetime      | not null              |

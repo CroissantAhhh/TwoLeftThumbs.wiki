@@ -21,6 +21,8 @@
 | createdAt     | datetime      | not null              |
 | updatedAt     | datetime      | not null              |
 
+* userId references Users
+
 ## Answers
 
 | Column Name   | Data Type     | Details               |
@@ -32,3 +34,6 @@
 | questionId    | integer       | not null, foreign key |
 | createdAt     | datetime      | not null              |
 | updatedAt     | datetime      | not null              |
+
+* userId references Users
+* questionId references Questions

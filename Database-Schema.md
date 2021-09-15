@@ -1,7 +1,22 @@
-Rough Notes:
+# Database Scheme
 
-Users, Questions, Answers
+## Users
 
-Questions: foreignKey userID
+| Column Name   | Data Type     | Details               |
+| ------------- | ------------- | --------------------- |
+| id            | integer       | not null, primary key |
 
-Answers: foreignKey userId, questionId
+## Questions
+
+| Column Name   | Data Type     | Details               |
+| ------------- | ------------- | --------------------- |
+| id            | integer       | not null, primary key |
+| userId        | integer       | not null, foreign key |
+
+## Answers
+
+| Column Name   | Data Type     | Details               |
+| ------------- | ------------- | --------------------- |
+| id            | integer       | not null, primary key |
+| userId        | integer       | not null, foreign key |
+| questionId    | integer       | not null, foreign key |

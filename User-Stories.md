@@ -27,7 +27,9 @@
 ## Demo User
 
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-
+    * When I'm on either the /signup or /login pages:
+        * I can click on a Demo User button to log me in and allow me access as a normal user.
+            * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ## Log Out
 
@@ -72,7 +74,7 @@
 
 * As a logged in user, I want to be able change my vote by clicking on the vote button associated with the answer/question anywhere that answer/question appears.
     * When I'm on the /questions, /questions/:id or /user/:id/questions pages:
-        * I can click the upvote/downvote button to make permanent changes to vote I have casted.
+        * I can click the upvote/downvote button to make permanent changes to votes I have casted.
 
 ## Deleting Questions
 * As a logged in user, I want to be able to delete my question by clicking a Delete button associated with the question anywhere that questions appears.

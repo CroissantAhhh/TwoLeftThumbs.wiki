@@ -17,7 +17,6 @@
 | Column Name   | Data Type     | Details               |
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
-| votes         | integer       | not null              |
 | title         | string        | not null              |
 | body          | text          | not null              |
 | userId        | integer       | not null, foreign key |
@@ -31,7 +30,6 @@
 | Column Name   | Data Type     | Details               |
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
-| votes         | integer       | not null              |
 | body          | text          | not null              |
 | userId        | integer       | not null, foreign key |
 | questionId    | integer       | not null, foreign key |
@@ -40,3 +38,18 @@
 
 * userId references Users
 * questionId references Questions
+
+## Votes
+
+| Column Name   | Data Type     | Details               |
+| ------------- | ------------- | --------------------- |
+| id            | integer       | not null, primary key |
+| answerId      | integer       | foreign key           |
+| userId        | integer       | foreign key           |
+| questionId    | integer       | foreign key           |
+| createdAt     | datetime      | not null              |
+| updatedAt     | datetime      | not null              |
+
+* userId references Users
+* questionId references Questions
+* answerId references Answers

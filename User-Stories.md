@@ -42,13 +42,10 @@
 
 ## Asking a Questions
 
-* As a logged in user, I want to be able to ask a new question about anything gaming related.
+* As a logged in user, I want to be able to ask a new question with specific keywords or about anything gaming related.
     * I can write and submit my new question.
-        * So hopefully someone could chime in and answer my question
-
-* As a logged in user, I want to be able to tag a new question with specific keywords about anything gaming related.
     * a question tagged with specific keywords should make it appear in a search using that specific keyword. 
-        
+        * So hopefully someone could chime in and answer my question
 
 ## Viewing Questions
 * As a logged in/ logged out user, I want to be able to view a selection of the most recent queries people have as.

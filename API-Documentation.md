@@ -19,12 +19,27 @@ This web app uses the following API routes to dynamically update the page to cre
   - `GET  /`
 
 ## Questions
-- a logged in user can get a form to ask or update a question, and delete their question
+- a logged in user can ask or update a question, and delete their question
 
   - `GET  /questions/ask`
   - `POST  /questions`
   - `GET  /questions/:questionId/edit`
   - `PATCH  /questions/:questionId`
   - `DELETE  /questions/:questionId`
+
+## Answers
+- a logged in user can submit a new answer, and edit or delete their summited answer
+
+  - `POST  /questions/:questionId/answers`
+  - `PATCH  /answers/:answersId`
+  - `DELETE  /answers/:answersId`
+
+## Votes
+- a logged in user and UpVote or DownVote a Question or Answer
+
+  - `POST  /questions/:questionId/votes`
+  - `POST  /answers/:answerId/votes`
+  - `DELETE  /questions/:questionId/votes`
+  - `DELETE  /answers/:answerId/votes`
 
 

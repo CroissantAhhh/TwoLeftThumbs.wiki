@@ -25,7 +25,7 @@ This page displays a form with which a logged in user can ask a new question, as
 * GET /questions/ask
 * POST /questions/ask
 
-## /questions/:questionid
+## /questions/:questionId
 
 This page displays a question, can be viewed by logged in users or guests. The question will show its vote count, along with all of its answered to it, sorted by most upvoted. If you are the user who posted the question, you will be able to edit or delete your question. If you are any other logged in user, you will be able to post an answer to the question. If you posted an answer to the question, you will also be able to edit or delete it.
 

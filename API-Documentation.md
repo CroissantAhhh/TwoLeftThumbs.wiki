@@ -42,4 +42,9 @@ This web app uses the following API routes to dynamically update the page to cre
   - `DELETE  /questions/:questionId/votes`
   - `DELETE  /answers/:answerId/votes`
 
+## Search
+- a user can search for specific keywords and the questions matching the search are displayed
+
+  - `GET /search:queryString`
+
 

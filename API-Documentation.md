@@ -13,4 +13,17 @@ This web app uses the following API routes to dynamically update the page to cre
   - `GET  /signup` 
   - `POST  /signup`
 
+## Home
+- displays the 10 most popular questions asked
+
+  - `GET  /`
+
+## Questions
+- a logged in user can get a form to ask or update a question
+
+  - `GET  /questions/ask`
+  - `POST  /questions`
+  - `GET  /questions/:questionId/edit`
+  - `PATCH  /questions/:questionId`
+
 

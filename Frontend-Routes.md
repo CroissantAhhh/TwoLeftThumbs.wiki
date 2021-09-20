@@ -7,12 +7,12 @@
 * GET /login
 * POST /login
 
-## /signup
+## /Users
 * Sign up page
 * This page displays a signup form.
 
-* GET /signup
-* POST /signup
+* GET /Users/register
+* POST /Users
 
 ## /
 As a logged in user, this page displays the ten most highly upvoted questions, and the user will be able to navigate to any of them. There will be a navigation bar that allows the logged in user to view their profile, and to log out as well. As a logged out user, this page will describe what the website is about, and displays prominently links to the sign up and login pages. _Logged out users will also given the option to browse as a demo user._

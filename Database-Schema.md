@@ -43,8 +43,9 @@
 | Column Name   | Data Type     | Details               |
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
+| dir           | integer       | not null, (-1, 0, 1)  |
 | answerId      | integer       | foreign key           |
-| userId        | integer       | foreign key           |
+| userId        | integer       | not null, foreign key |
 | questionId    | integer       | foreign key           |
 | createdAt     | datetime      | not null              |
 | updatedAt     | datetime      | not null              |

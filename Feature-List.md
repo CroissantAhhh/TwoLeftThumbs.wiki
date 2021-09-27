@@ -2,10 +2,10 @@
 
 # 1. New account creation, log in, log out, and guest/demo login
    * Users can sign up, log in, and log out.
-   * Users can use a demo log in to try the site.
+   * New users can browse the site as a demo user that can do anything that a regular user can
    * Users can't use certain features without logging in (like asking and answering questions ).
-   * Logged in users are directed to their profile page which displays their asked questions.
-   * Logged out users are directed to a page displaying several recent questions.
+   * Logged in users are directed to the questions list page
+   * Logged out users are directed to the login page
 
 # 2. Ask Questions
    * Logged in users can post questions.
@@ -19,24 +19,9 @@
 
 # 4. Search for Questions
    * All users can search for specific questions.
-   * Set number of displayed results per page.
-   * Results can be sorted by Newest, Active, and Total Votes.
-   * Section for Advanced Search Options.
-   * Page Selectors and Results per Page options display on the bottom of the page.
-
+   * Results are sorted by total votes
 
 # 5. Upvote / Downvote Answer
    * Logged in users can upvote answers
    * Logged in users can downvote answers
    * Logged in users can remove their own Upvote / Downvote
-   * All users can see how many users have Upvote / Downvote an answer
-
-# 6. Bonus Features
-   * Question Categories
-   * Comment on Questions / Answers
-   * Reputation feature for users
-   * Let users save questions and answers
-   
-
-
-  

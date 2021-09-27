@@ -31,7 +31,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Question Routes
 
-- users can see a list of questions, see a specific question page. Logged in users may post a new question with a form
+- logged in users can see a list of questions, see a specific question page, and may post a new question with a form
   - `GET  /questions`
   - `GET  /questions/add`
   - `POST  /questions`
@@ -64,7 +64,7 @@ This web app uses the following API routes to dynamically update the page to cre
   - `POST  /votes/questions/:questionId`
 
 ## Search
-- a user can search for specific keywords and the questions matching the search are displayed
+- a logged in user can search for specific keywords and the questions matching the search are displayed
 
   - `GET /search/?queryString`
 

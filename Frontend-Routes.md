@@ -1,44 +1,49 @@
-# User-facing routes
+# Frontend Routes
+This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## /login
-* Log in page
-* This page displays a log in form
+## Homepage Routes
 
-* GET /login
-* POST /login
+- the about page, this page is the default homepage for logged out users, logged in users may also navigate to this page
+  - `GET  /` (for logged out users)
+  - `GET  /about` (for logged in users)
 
-## /Users
-* Sign up page
-* This page displays a signup form.
+- the team page, that shows the creators of the website
+  - `GET  /team`
 
-* GET /Users/register
-* POST /Users
 
-## /
-As a logged in user, this page displays the ten most highly upvoted questions, and the user will be able to navigate to any of them. There will be a navigation bar that allows the logged in user to view their profile, and to log out as well. As a logged out user, this page will describe what the website is about, and displays prominently links to the sign up and login pages. _Logged out users will also given the option to browse as a demo user._
+## User Routes
 
-* GET /
+### SignUp
+- a new user can request a form and submit it to signup for a new account.
 
-## /questions/ask
-This page displays a form with which a logged in user can ask a new question, as well as a navigation bar with login/signup or logout buttons.
+  - `GET  /users/register` 
 
-* GET /questions/ask
-* POST /questions/ask
+### Login
+- A user may use this form to submit login credentials to login and authenticate to the website. 
 
-## /questions/:questionId
+  - `GET  /users/login`
 
-This page displays a question, can be viewed by logged in users or guests. The question will show its vote count, along with all of its answered to it, sorted by most upvoted. If you are the user who posted the question, you will be able to edit or delete your question. If you are any other logged in user, you will be able to post an answer to the question. If you posted an answer to the question, you will also be able to edit or delete it.
+## Question Routes
 
-* POST /questions/:questionId/votes
-* DELETE /questions/:questionId
-* PUT /questions/:questionId
-* POST /questions/:questionId/answer
-* DELETE /answers/:answerId
-* PUT /answers/:answerId
+- users can see a list of questions, see a specific question page. Logged in users may navigate to a form to post a new question
+  - `GET  /questions`
+  - `GET  /questions/add`
+  - `GET  /questions/:questionId`
 
-## /search/:searchQuery
+- logged in users can navigate to a form to edit their own questions
+  - `GET  /questions/:questionId/edit`
 
-This page displays the search results of whatever the user queried. The search results will be the top 10 most upvoted questions that are relevant to the search query. Both logged in and guest users will be able to search, view search results, and navigate to individual search results. 
+- logged in users can navigate to a confirmation page to delete their own questions
+  - `GET  /questions/:questionId/delete`
 
-* GET /questions/:questionId
+## Answers
+
+- a logged in user can navigate to a form to edit an answer posted by them
+  - `GET  /answers/:answerId/edit`
+
+## Search
+- a user can search for specific keywords and the questions matching the search are displayed
+
+  - `GET /search/?queryString`
+
 

@@ -45,7 +45,7 @@ This web app uses the following API routes to dynamically update the page to cre
   - `GET  /questions/:questionId/delete`
   - `DELETE  /questions/:questionId`
 
-## Answers
+## Answers Routes
 - a logged in user can add answers to a specific question page
 
   - `POST  /answers`
@@ -57,13 +57,13 @@ This web app uses the following API routes to dynamically update the page to cre
 - a logged in user can delete an answer posted by them
   - `DELETE  /questions/:questionId`
 
-## Votes
+## Votes Routes
 - a logged in user can upvote and downvote questions and answers
 
   - `POST  /votes/:answerId`
   - `POST  /votes/questions/:questionId`
 
-## Search
+## Search Routes
 - a logged in user can search for specific keywords and the questions matching the search are displayed
 
   - `GET /search/?queryString`

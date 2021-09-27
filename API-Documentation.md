@@ -57,13 +57,6 @@ This web app uses the following API routes to dynamically update the page to cre
 - a logged in user can delete an answer posted by them
   - `DELETE  /questions/:questionId`
 
-## Answers
-- a logged in user can submit a new answer, and edit or delete their summited answer
-
-  - `POST  /questions/:questionId/answers`
-  - `PATCH  /answers/:answersId`
-  - `DELETE  /answers/:answersId`
-
 ## Votes
 - a logged in user can upvote and downvote questions and answers
 

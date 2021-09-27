@@ -67,8 +67,8 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Votes
 - a logged in user can upvote and downvote questions and answers
 
-  - `POST  /votes/:answerId
-  - `POST  /votes/questions/:questionId
+  - `POST  /votes/:answerId`
+  - `POST  /votes/questions/:questionId`
 
 ## Search
 - a user can search for specific keywords and the questions matching the search are displayed
